@@ -1,0 +1,1 @@
+to start the mod, you need to get copper, coal, scrap,sand and lead
